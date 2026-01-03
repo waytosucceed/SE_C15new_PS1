@@ -1,0 +1,186 @@
+{
+  "heading": "SE6_Problem Solving by Substitution",
+  "topics": [
+    {
+      "heading": "Problem Solving by Substitution",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "If ‘+’ = ÷, ‘−’ = ×, ‘×’ = +, and ‘÷’ = −, find the value of:<br>12 + 6 − 2 × 3 ÷ 2"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "If * = +, / = −, @ = ×, and # = ÷, evaluate:<br>10 * 2 @ 3 / 4 # 2"
+    ],
+    "options": [
+      { "text": "12" },
+      { "text": "13" },
+      { "text": "14" },
+      { "text": "15" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "If ‘$’ = +, ‘&’ = −, ‘%’ = ×, and ‘^’ = ÷, then what is:<br>8 $ 4 % 2 ^ 2 & 3"
+    ],
+    "options": [
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" },
+      { "text": "10" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "If ‘A’ = ×, ‘B’ = +, ‘C’ = −, and ‘D’ = ÷, find the value of:<br>5 A 4 B 6 C 2 D 2"
+    ],
+    "options": [
+      { "text": "22" },
+      { "text": "23" },
+      { "text": "24" },
+      { "text": "25" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "If ‘>’ = −, ‘<’ = ÷, ‘=’ = ×, and ‘#’ = +, then evaluate:<br>12 > 4 = 2 < 2 # 3"
+    ],
+    "options": [
+      { "text": "10" },
+      { "text": "11" },
+      { "text": "12" },
+      { "text": "13" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["If # = −, & = +, @ = ÷, and ^ = ×, then find the value of:<br>14 # 8 @ 4 & 3 ^ 2"],
+    "options": [
+      { "text": "10" },
+      { "text": "14" },
+      { "text": "18" },
+      { "text": "20" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["In a special code: 0 = x, 1 = y, 2 = z, 3 = p, 4 = q, 5 = r, 6 = s, 7 = t, 8 = u, 9 = v, 10 = 'yx'.<br>What is the value of: (zy + tt) − yx?"],
+    "options": [
+      { "text": "85" },
+      { "text": "86" },
+      { "text": "87" },
+      { "text": "88" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["If X = +, Y = −, Z = ×, and W = ÷, then what is the value of:<br>30 Z 2 W 3 X 8 Y 10"],
+    "options": [
+      { "text": "18" },
+      { "text": "19" },
+      { "text": "20" },
+      { "text": "21" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["If L = +, M = −, and N = ×, then what is the value of:<br>6 N 7 L 5 M 4"],
+    "options": [
+      { "text": "47" },
+      { "text": "45" },
+      { "text": "43" },
+      { "text": "41" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["If P means '+', Q means '−', and R means '×', then what is the value of:<br>(8 R 5) P (Q 7)"],
+    "options": [
+      { "text": "33" },
+      { "text": "34" },
+      { "text": "35" },
+      { "text": "36" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["If J = +, K = −, L = ×, and M = ÷, then what is the value of:<br>100 J (110 M 11) − (7 K 2)"],
+    "options": [
+      { "text": "105" },
+      { "text": "205" },
+      { "text": "155" },
+      { "text": "255" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["If > is +, < is −, = is ×, and @ is ÷, find the value of:<br>6 > 4 = 3 < 8 @ 2"],
+    "options": [
+      { "text": "10" },
+      { "text": "8" },
+      { "text": "14" },
+      { "text": "12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["In a code language: 0 = x, 1 = y, 2 = z, 3 = p, 4 = q, 5 = r, 6 = s, 7 = t, 8 = u, 9 = v, 10 = 'yx'.<br>What is the value of: (zp + qr) × yz?"],
+    "options": [
+      { "text": "684" },
+      { "text": "816" },
+      { "text": "916" },
+      { "text": "729" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["If ! = +, ? = ×, $ = ÷, and ~ = −, find the value of:<br>25 ? 2 $ 5 ! 8 ~ 4"],
+    "options": [
+      { "text": "14" },
+      { "text": "12" },
+      { "text": "16" },
+      { "text": "13" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["If U = +, V = −, W = ×, and X = ÷, which of the following is correct?"],
+    "options": [
+      { "text": "7 U 3 W 2 V 4 X 2 = 10" },
+      { "text": "5 W 4 U 3 V 2 = 20" },
+      { "text": "16 X 4 U 2 V 1 = 10" },
+      { "text": "None of these" }
+    ],
+    "answer": 3
+  }
+]
+
+    }
+  ]
+}
